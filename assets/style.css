@@ -348,18 +348,9 @@ main > section { background-image:none; }
   .contact-form .button { width:max-content; }
 }
 
-/* Keep every ticker label and marker visible on narrow phone screens. */
+/* Hide the competency ticker on phones to keep the mobile flow compact. */
 @media (max-width:850px) {
-  .ticker-track {
-    min-width:0;
-    width:100%;
-    justify-content:space-between;
-    gap:clamp(4px, 1.1vw, 14px);
-    padding:0;
-    font-size:clamp(6.5px, 2.13vw, 12px);
-    letter-spacing:.04em;
-  }
-  .ticker i { flex-basis:9px; width:9px; height:9px; }
+  .ticker { display:none; }
 }
 
 /* Shared document-friendly typeface */
@@ -384,7 +375,7 @@ main > section { background-image:none; }
 
 /* Mobile hero image: keep the photograph clear without a dark bottom band. */
 @media (max-width:850px) {
-  .hero-image::after { background:none; }
+  .hero-image::after { display:none; }
 }
 
 /* Careers page */
